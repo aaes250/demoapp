@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "217251830822",
+    "project_id": "praticals-62763",
+    "storage_bucket": "praticals-62763.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217251830822:android:7543fa57adf3f387cc5ae7",
+        "android_client_info": {
+          "package_name": "com.pra.signup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuWyhAXg5sIR3QQ6ZqTsGk11RKcY8swVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

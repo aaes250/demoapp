@@ -1,20 +1,22 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React from 'react';
+import { NavigationContainer } from '@react-navigation/native';
+import {createNaviteStackNavigator} from '@react-navigation/native-stack';
+
+import loginpage from'./screens/loginpage';
+import signuppage from './screens/signuppage';
+import homepage from './screens/homepage';
+
+const Stack = createNaviteStackNavigator();
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <NavigationContainer>
+      <Stack.Navigator>
+        <Stack.Screen name='Login' component = {loginpage}/>
+        <Stack.Screen name = 'Signup' component={signuppage}/>
+        <Stack.Screen name ='Home' component = {homepage}/>
+      </Stack.Navigator>
+
+    </NavigationContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
